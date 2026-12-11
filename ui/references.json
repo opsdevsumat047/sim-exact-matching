@@ -1,0 +1,170 @@
+[
+  [
+    "1",
+    "dense",
+    "On the Exact Matching Problem in Dense Graphs",
+    "https://arxiv.org/html/2401.03924v1",
+    "El Maalouly, Haslebacher & Wulf, STACS 2024. Full arXiv version. Section 4 defines the property, Figures 4–5 give interval and bipartite interval counterexamples, and Appendix B.1 proves the chord-property implication."
+  ],
+  [
+    "2",
+    "stacs",
+    "STACS 2024 proceedings record",
+    "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2024.33",
+    "Publisher’s version of the primary paper. Numbered results in this notebook follow the full arXiv version."
+  ],
+  [
+    "3",
+    "background",
+    "Exact Matching: Algorithms and Related Problems",
+    "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2023.29",
+    "Nicolas El Maalouly, STACS 2023. Problem formulation, complexity context and relationship to Top-k Perfect Matching."
+  ],
+  [
+    "4",
+    "approx",
+    "An Approximation Algorithm for the Exact Matching Problem in Bipartite Graphs",
+    "https://arxiv.org/abs/2307.02205",
+    "Dürr, El Maalouly & Wulf, 2023. Background on one-sided approximation of the red count."
+  ],
+  [
+    "5",
+    "activity",
+    "ETH Theory of Combinatorial Algorithms · Activity Report 2024",
+    "https://ti.inf.ethz.ch/ew/report/2024.html",
+    "Institutional record of the doctoral work and the student project by Konstantinos Lakis."
+  ],
+  [
+    "6",
+    "thesis",
+    "Towards a Deterministic Polynomial Time Algorithm for the Exact Matching Problem",
+    "https://www.research-collection.ethz.ch/server/api/core/bitstreams/6ca1c862-aa54-4a2d-b576-0fba1d4f02a9/content",
+    "Nicolas El Maalouly, ETH Zürich doctoral thesis, 2024. Full text and examination record."
+  ],
+  [
+    "7",
+    "assign",
+    "Solving an Assignment Problem",
+    "https://developers.google.com/optimization/assignment/assignment_example",
+    "Binary assignment formulation. The study adds an equality for the number of selected red edges."
+  ],
+  [
+    "8",
+    "lp",
+    "lp_solve 5.5 API reference",
+    "https://lpsolve.sourceforge.net/5.5/lp_solveAPIreference.htm",
+    "Independent integer solver. Documents binary variables, bounds, equality rows and solution extraction."
+  ],
+  [
+    "9",
+    "status",
+    "lp_solve termination codes",
+    "https://lpsolve.sourceforge.net/5.5/solve.htm",
+    "Distinguishes an optimal feasible solution, infeasibility and inconclusive outcomes."
+  ],
+  [
+    "10",
+    "py",
+    "Python itertools.permutations",
+    "https://docs.python.org/3/library/itertools.html#itertools.permutations",
+    "Reference for the labelled-bijection oracle in Python."
+  ],
+  [
+    "11",
+    "rng",
+    "Python random",
+    "https://docs.python.org/3/library/random.html",
+    "Seeded sampling of deletion supports, colours and vertex relabellings in the external solver audit."
+  ],
+  [
+    "C",
+    "census",
+    "Full deletion census · JSON",
+    "results/census.json",
+    "Per-stratum counts, spectrum frequencies, example matrices and the number of per-instance solver comparisons."
+  ],
+  [
+    "V",
+    "validation",
+    "Integer solver audit · JSON",
+    "results/validation.json",
+    "Every tested matrix, target answer and positive witness, with seed, engine version and census checksum."
+  ],
+  [
+    "M",
+    "methods",
+    "Technical report and proofs",
+    "report.html",
+    "Definitions, proof sketches, deletion threshold, comparator audit, scope and limitations."
+  ],
+  [
+    "P",
+    "censuscode",
+    "Census implementation",
+    "src/census.mjs",
+    "Rebuilds the full ternary population by enumeration, rechecks it with DP and verifies combinatorial totals."
+  ],
+  [
+    "E",
+    "exact",
+    "Python exact solvers",
+    "src/exact.py",
+    "Independent permutation and subset-DP implementations with a CLI for exported matrices."
+  ],
+  [
+    "I",
+    "integer",
+    "Binary integer solver",
+    "src/ilp.py",
+    "lp_solve binding, model construction and exact certificate checks."
+  ],
+  [
+    "T",
+    "checks",
+    "Validation protocol",
+    "src/validate.py",
+    "Seeded stratified cases, adversarial fixtures, mathematical invariants and external solver comparisons."
+  ],
+  [
+    "U",
+    "ui",
+    "Live graph solver",
+    "ui/solver.js",
+    "Computes the explorer spectrum, matching certificates and parity gaps from the current matrix."
+  ],
+  [
+    "R",
+    "reproduce",
+    "Reproduction guide",
+    "README.md",
+    "Prerequisites, local commands, data format, tested scope and application wording."
+  ],
+  [
+    "B",
+    "builder",
+    "Page builder",
+    "src/build.py",
+    "Generates tables, figures shown in the text and the citation footer from the evidence archive."
+  ],
+  [
+    "Q",
+    "tests",
+    "Regression tests",
+    "src/test.mjs",
+    "Checks the live solver on the audit corpus, each possible three-by-three input, and explicit edge cases."
+  ],
+  [
+    "L",
+    "links",
+    "External source checks",
+    "results/source-checks.json",
+    "Retrieval status, title or format, and response checksum for every external footer link."
+  ],
+  [
+    "F",
+    "brief",
+    "Three-page research brief · PDF",
+    "research-brief.pdf",
+    "Portable summary of the research question, complete deletion table, hand proof, example and target-level audit."
+  ]
+]

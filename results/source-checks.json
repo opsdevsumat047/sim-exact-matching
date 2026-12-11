@@ -1,0 +1,94 @@
+{
+  "checkedOn": "2026-12-11",
+  "method": "HTTPS GET with redirects followed; page title or PDF format inspected. Status applies at the recorded date.",
+  "resources": [
+    {
+      "id": "1",
+      "url": "https://arxiv.org/html/2401.03924v1",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "On the Exact Matching Problem in Dense Graphs",
+      "responseBytes": 949300,
+      "responseSha256": "95691660f5fc70052e24edbcdef7db5ff3e839bafa7ffe31bbbc706c30f0db79"
+    },
+    {
+      "id": "2",
+      "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2024.33",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "On the Exact Matching Problem in Dense Graphs",
+      "responseBytes": 141041,
+      "responseSha256": "b66c519a29ab472a70aa4b3cfb40365ae1472d6d8289d4117b76d7ac22ee7c5e"
+    },
+    {
+      "id": "3",
+      "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2023.29",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "Exact Matching: Algorithms and Related Problems",
+      "responseBytes": 122711,
+      "responseSha256": "feee43bdb3e0a622b104772f19963ff37d5eb05e8d44c2e44c9e73b1336a9c62"
+    },
+    {
+      "id": "4",
+      "url": "https://arxiv.org/abs/2307.02205",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "[2307.02205] An Approximation Algorithm for the Exact Matching Problem in Bipartite Graphs",
+      "responseBytes": 41162,
+      "responseSha256": "b40174c3a553a7ce64734ca14139ba707dc46718f21fbaa398856dbc50710be6"
+    },
+    {
+      "id": "5",
+      "url": "https://ti.inf.ethz.ch/ew/report/2024.html",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "Activity Report 2024 (Theory of Combinatorial Algorithms, ETH Zürich)",
+      "responseBytes": 46592,
+      "responseSha256": "7c9c85a1797d8300e0aeee4847317e330442f3ead1383a00da37a962f8893ac0"
+    },
+    {
+      "id": "6",
+      "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/6ca1c862-aa54-4a2d-b576-0fba1d4f02a9/content",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "PDF thesis; title and author checked against ETH full text.",
+      "responseBytes": 1578886,
+      "responseSha256": "3a0097f3f1f1c78682e41a9d2783fcca0e852017e0dce88fd4c05871677f9be5"
+    },
+    {
+      "id": "7",
+      "url": "https://developers.google.com/optimization/assignment/assignment_example",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "Solving an Assignment Problem | OR-Tools | Google for DevelopersGoogleGoogle",
+      "responseBytes": 503803,
+      "responseSha256": "138dad7ba43736cb91d72f4ddcad1f129e9030d404061f6d88ded7043b5a1e42"
+    },
+    {
+      "id": "8",
+      "url": "https://lpsolve.sourceforge.net/5.5/lp_solveAPIreference.htm",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "lp_solve API reference",
+      "responseBytes": 30876,
+      "responseSha256": "c4a52d913bec0794a1848a3fe2b6c0cec0a7d888c52cae4215c91373890a08fa"
+    },
+    {
+      "id": "9",
+      "url": "https://lpsolve.sourceforge.net/5.5/solve.htm",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "solve",
+      "responseBytes": 6112,
+      "responseSha256": "badb66baac27f90adb7bd7c16811c717e06250224f5af4cc7f9fe08748834063"
+    },
+    {
+      "id": "10",
+      "url": "https://docs.python.org/3/library/itertools.html#itertools.permutations",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "itertools — Functions creating iterators for efficient looping — Python 3.15.3 documentation",
+      "responseBytes": 176026,
+      "responseSha256": "2cb25a3b84785a845626ef9a156ca043a5bade6da6b099d29adb3f04c0a6f20e"
+    },
+    {
+      "id": "11",
+      "url": "https://docs.python.org/3/library/random.html",
+      "httpStatus": 200,
+      "retrievedTitleOrFormat": "random — Generate pseudo-random numbers — Python 3.15.3 documentation",
+      "responseBytes": 115853,
+      "responseSha256": "c5db9894e046c08bcfb66309aac8f85de5a6e6e289b936f583872ca47c332993"
+    }
+  ]
+}

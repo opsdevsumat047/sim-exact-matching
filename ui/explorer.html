@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b4943"><title>Sim · Exact matching under edge deletion</title><link rel="stylesheet" href="ui/style.css"></head>
+<body>
+<a class="skip" href="#explorer">Skip to simulator</a>
+<header class="top"><div class="wrap navline"><a class="brand" href="#top">Sim</a><nav aria-label="Notebook navigation"><a href="#explorer">Simulator</a><a href="#census">Census</a><a href="#sources">Sources</a></nav><a class="report-link" href="report.html">Technical report <span aria-hidden="true">↗</span></a></div></header>
+<main id="top" class="wrap">
+<section class="hero">
+<div><div class="eyebrow">Combinatorial optimization</div><h1>Exact matching<br><em>under edge deletion.</em></h1><p>How many red edges can a perfect matching contain? Remove an edge, inspect a witness, and see where parity leaves a gap. <a class="cite" href="#ref-dense">[1]</a></p></div>
+<aside class="hero-aside"><div class="smallcaps">Exhaustive census · K<sub>4,4</sub></div><strong>@@total@@</strong><div>labelled red, blue and missing-edge configurations</div><a href="#census">Explore the evidence <span aria-hidden="true">↓</span></a></aside>
+</section>
+<section id="explorer">
+<div class="section-title"><h2>Graph explorer</h2><a href="report.html#solvers">Solver methods ↗</a></div>
+<div class="workbench">
+<div class="toolbar"><label>Graph instance<select id="preset"><option value="threshold">Witness · @@threshold@@ deleted edges</option><option value="cycle">Alternating cycle</option><option value="complete">Complete bipartite</option><option value="chain">Nested neighbourhoods</option><option value="custom" hidden>Edited graph</option></select></label><label>Vertices per side<select id="size" aria-label="Vertices per side"></select></label><div class="mode" aria-label="Display mode"><button id="graphMode" aria-pressed="true">Graph</button><button id="matrixMode" aria-pressed="false">Edit matrix</button></div></div>
+<div class="experiment">
+<div class="drawing">
+<div class="plate-head"><div class="smallcaps">Bipartite graph</div><div class="edge-key"><span><i class="red"></i>Red</span><span><i class="blue"></i>Blue</span></div></div>
+<div id="plot"></div>
+<div class="plate-foot"><span id="graphInfo"></span><button id="export" title="Download this matrix and its computed spectrum">Export JSON ↓</button></div>
+</div>
+<div class="readout"><div class="smallcaps">Exact enumeration</div><h3>Matching spectrum</h3><p>Select a red-edge count to inspect its matchings.</p>
+<div class="histtitle"><span>Red edges <i>k</i></span><span>Matchings</span></div><div id="spectrum" aria-label="Choose a target red-edge count"></div>
+<div id="witnessInfo" aria-live="polite"></div>
+</div>
+</div>
+<div class="resultbar"><strong id="property"></strong><span id="verdict"></span><a class="cite" href="#ref-dense" aria-label="Definition of Karzanov’s property">[1]</a></div>
+</div>
+</section>
+<section id="census" class="lower-section"><div class="section-title"><div><div class="eyebrow">Exhaustively verified</div><h2>The deletion census</h2></div><a href="results/census.json">Census data ↗</a></div>
+<p class="section-intro">At <strong>@@threshold@@ deleted edges</strong>, a colouring of K<sub>4,4</sub> first loses an intermediate count of the same parity. Select a deletion count to inspect its entire population. <a class="cite" href="#ref-census">[C]</a></p>
+<div class="census-panel"><div class="chart"><div class="chart-title"><strong>Colourings with a parity violation</strong><span>Count by deleted edges</span></div><div id="bars" aria-label="Select a deletion stratum"></div><div class="axis">Number of edges deleted</div></div><div id="stratum" aria-live="polite"></div></div>
+<details class="data-table"><summary>View the complete census table</summary><div class="table-scroll">@@census_table@@</div></details>
+</section>
+<section class="lower-section checks"><div><div class="eyebrow">Verification</div><h2>When a shortcut fails</h2><p>Even on the complete graph, the minimum and maximum red counts can bracket an impossible target. <a class="cite" href="#ref-census">[C]</a></p><a class="textlink" href="report.html#audit">Inspect the false-positive audit ↗</a></div>
+<div class="checkitem"><strong>@@baseline_gaps@@</strong><span>complete colourings with an ordinary gap</span></div><div class="checkitem"><strong>@@baseline_violations@@</strong><span>complete colourings with a same-parity gap</span></div></section>
+</main>
+<footer id="sources"><div class="wrap"><div class="eyebrow">Research notes</div><h2>Sources &amp; resources</h2><p class="footintro">Primary literature, research context, and the executable evidence behind this notebook.</p>@@references@@<div class="footline"><span>Sim</span><span>Independent computational study · December 2026</span></div></div></footer>
+<script id="archive" type="application/json">@@archive@@</script>
+<script src="ui/solver.js"></script><script src="ui/explorer.js"></script></body></html>
